@@ -1,0 +1,10 @@
+2026-12-17 22:33:46,316 - ERROR - Erreur de retrait : Solde insuffisant pour ce retrait.
+2026-12-17 22:33:46,317 - ERROR - Erreur de dépôt : Le montant du dépôt doit être positif.
+2026-12-17 22:33:46,318 - ERROR - Erreur de retrait : Le montant du retrait doit être positif.
+2026-12-17 22:33:54,839 - ERROR - Erreur de retrait : Solde insuffisant pour ce retrait.
+2026-12-17 22:33:54,845 - ERROR - Erreur de dépôt : Le montant du dépôt doit être positif.
+2026-12-17 22:33:54,848 - ERROR - Erreur de retrait : Le montant du retrait doit être positif.
+2026-12-17 22:47:03,952 - ERROR - Ligne 6 : le prix doit être numérique.
+2026-12-17 22:47:47,982 - ERROR - Ligne 6 : le prix doit être numérique.
+2026-12-17 22:48:09,709 - ERROR - Ligne 6 : le prix doit être numérique.
+2026-12-17 22:48:24,143 - ERROR - Ligne 6 : le prix doit être numérique.

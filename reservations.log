@@ -1,0 +1,13 @@
+2026-12-17 22:36:11,904 - INFO - Réservation confirmée pour Alice (2 places). ID : 1
+2026-12-17 22:36:11,905 - INFO - Réservation confirmée pour Bob (2 places). ID : 2
+2026-12-17 22:36:11,906 - ERROR - Tentative échouée pour 'Charlie' : Capacité dépassée. Client ajouté à la file d'attente.
+2026-12-17 22:36:11,906 - ERROR - Tentative échouée pour '' : Nom du client requis.
+2026-12-17 22:36:26,992 - INFO - Réservation confirmée pour Alice (5 places). ID : 1
+2026-12-17 22:36:26,992 - ERROR - Tentative échouée pour 'Bob' : Capacité dépassée. Client ajouté à la file d'attente.
+2026-12-17 22:36:26,993 - INFO - Réservation confirmée pour Alice (5 places). ID : 2
+2026-12-17 22:36:26,993 - ERROR - Tentative échouée pour 'Bob' : Capacité dépassée. Client ajouté à la file d'attente.
+2026-12-17 22:36:26,997 - INFO - Réservation confirmée pour Alice (1 places). ID : 3
+2026-12-17 22:36:26,997 - INFO - Réservation confirmée pour Bob (1 places). ID : 4
+2026-12-17 22:36:26,999 - ERROR - Tentative échouée pour '' : Nom du client requis.
+2026-12-17 22:36:27,000 - ERROR - Tentative échouée pour 'Alice' : Nombre de places invalide.
+2026-12-17 22:36:27,001 - INFO - Réservation confirmée pour Alice (2 places). ID : 5
